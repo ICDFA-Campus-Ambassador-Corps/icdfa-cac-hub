@@ -1,0 +1,12 @@
+# LibreOffice lock files
+.~lock.*
+
+# Microsoft Office temporary and lock files
+~$*
+*.tmp
+
+# Operating system metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
+Desktop.ini
