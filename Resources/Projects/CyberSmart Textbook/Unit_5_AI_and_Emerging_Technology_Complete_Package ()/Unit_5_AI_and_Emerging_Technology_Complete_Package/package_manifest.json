@@ -1,0 +1,29 @@
+{
+  "title": "Unit 5: Artificial Intelligence and Emerging Technology",
+  "edition": "1.0",
+  "date": "2026-07-24",
+  "student_chapters": [
+    "24: Introduction to Artificial Intelligence",
+    "25: How AI Works",
+    "26: Benefits of AI",
+    "27: AI Risks and Deepfakes",
+    "28: Responsible AI Use",
+    "29: Internet of Things",
+    "30: Blockchain and Digital Assets",
+    "31: Future Technologies"
+  ],
+  "included_images": [
+    "figure_ai_pipeline.png",
+    "figure_blockchain_network.png",
+    "figure_deepfake_verification.png",
+    "figure_future_technologies.png",
+    "figure_iot_ecosystem.png",
+    "figure_responsible_ai.png"
+  ],
+  "source_count": 11,
+  "notes": [
+    "Student and teacher editions are separate.",
+    "Illustrations are original conceptual learning visuals.",
+    "The material is educational and requires adaptation to local policy and law."
+  ]
+}
