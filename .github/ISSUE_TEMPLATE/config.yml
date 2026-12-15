@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing & Naming Guidelines
+    url: https://github.com/ICDFA-Campus-Ambassador-Corps/icdfa-cac-hub/blob/main/CONTRIBUTING.md
+    about: Review folder placement, file naming conventions, and large-file rules before submitting.
+  - name: Code of Conduct & Institutional Charter
+    url: https://github.com/ICDFA-Campus-Ambassador-Corps/icdfa-cac-hub/blob/main/CODE_OF_CONDUCT.md
+    about: Read the ICDFA Campus Ambassador Corps collaboration and stewardship standards.
