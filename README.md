@@ -76,6 +76,7 @@ Use this master file for official correspondence, event banners, slide decks, ce
 - **Conduct & Stewardship:** All contributors and stakeholders are expected to uphold our [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 - **Submitting Without Git:** Open a **Document Submission / Update Request** under the **Issues** tab and an administrator will review and upload your files.
 - **Repository Hygiene:** Temporary Office/LibreOffice lock files (`.~lock.*`, `~$*`) and OS metadata files are automatically ignored via [`.gitignore`](.gitignore).
+- **Licensing & Institutional Rights:** All materials and brand assets are governed by our [`LICENSE`](LICENSE) (All Rights Reserved — International Cybersecurity & Digital Forensics Academy).
 
 ---
 
