@@ -1,40 +1,85 @@
-# ICDFA Campus Ambassador Corps — Central Resource Hub (`icdfa-cac-hub`)
+<div align="center">
 
-Central resource hub and live archive for the **ICDFA Campus Ambassador Corps (CAC)**, housing CyberSmart curriculum materials, project workstreams, roadmaps, blueprints, monthly operational reports, and executive meeting summaries for corps members, volunteers, administrators, and stakeholders.
+<img src="Resources/Brand%20Assets/icdfa-cac-emblem-1080p.png" alt="ICDFA Campus Ambassadors Corps Official Emblem" width="210" />
 
----
+# ICDFA Campus Ambassador Corps
 
-## Repository Structure
+**Central Resource Hub & Live Institutional Archive (`icdfa-cac-hub`)**
 
-### Root Documents
-- `Ambassador Names.docx` — Official directory of Campus Ambassador Corps members.
-- `official correspondence names on letterhead.docx` — Official correspondence reference list.
+*LEARN. REPRESENT. EMPOWER. SECURE.*
 
-### [`Documents/`](Documents/)
-Core administrative records, governance documentation, and operational reporting:
-- [`Documents/Executive Meeting Summaries/`](Documents/Executive%20Meeting%20Summaries/) — Weekly executive meeting summaries and review checklists.
-- [`Documents/Monthly Reports/`](Documents/Monthly%20Reports/) — Monthly operational reports tracking corps progress and milestones.
-- `Documents/STALE DOCUMENTS.7z` — Archived historical documents kept for reference.
+![Organization](https://img.shields.io/badge/ICDFA-Campus%20Ambassador%20Corps-12155A?style=for-the-badge)
+![Repository](https://img.shields.io/badge/Hub-Live%20Archive-0B5D82?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Cybersecurity%20%26%20Digital%20Forensics-Education-12155A?style=for-the-badge)
 
-### [`Resources/`](Resources/)
-Program deliverables, strategic blueprints, and active project workstreams:
-- [`Resources/Ambassador Names/`](Resources/Ambassador%20Names/) — Ambassador lists and supporting reference records.
-- [`Resources/Roadmap And Blueprint/`](Resources/Roadmap%20And%20Blueprint/) — Project blueprints, phased festival roadmaps, and official corps letterhead.
-- [`Resources/Projects/`](Resources/Projects/)
-  - [`Cyber-Festival 2026/`](Resources/Projects/Cyber-Festival%202026/) — Planning documents and assets for the ICDFA Online Cybersecurity Festival 2026.
-  - [`CyberSmart Textbook/`](Resources/Projects/CyberSmart%20Textbook/) — CyberSmart Nigeria curriculum units, editorial reviews, feedback deliverables, and external reviewer correspondence.
-  - [`Physical Workshop/`](Resources/Projects/Physical%20Workshop/) — Planning and operational materials for physical workshops.
-  - [`WorkStream A/`](Resources/Projects/WorkStream%20A/) — Workstream A deliverables and documentation.
-  - [`WorkStream B/`](Resources/Projects/WorkStream%20B/) — Workstream B deliverables and documentation.
+[Overview](#overview) &nbsp;·&nbsp; [Core Documents](#core-documents) &nbsp;·&nbsp; [Projects & Workstreams](#projects--workstreams) &nbsp;·&nbsp; [Brand Assets](#brand-assets) &nbsp;·&nbsp; [Guidelines](#guidelines-for-corps-members-volunteers--admins)
+
+</div>
 
 ---
 
-## For Corps Members, Volunteers & Administrators
+## Overview
 
-- **Browsing Documents:** Navigate directly through the folders above to view PDFs, reports, and project plans, or download editable `.docx` / `.xlsx` / `.zip` packages as needed.
-- **Maintaining Cleanliness:** Temporary Office/LibreOffice lock files (`.~lock.*`, `~$*`) and OS metadata files are automatically excluded via `.gitignore`.
-- **Large Files:** When adding large files (20 MB+), commit them individually to keep repository history clean and stay within GitHub file size limits (max 100 MB per file).
+Welcome to the official central repository of the **International Cybersecurity & Digital Forensics Academy (ICDFA) — Campus Ambassador Corps (CAC)**.
+
+This hub serves as the single source of truth and live archive for **corps members, volunteers, administrators, and stakeholders**, housing governance documentation, weekly executive meeting summaries, monthly operational reports, strategic blueprints, CyberSmart Nigeria curriculum deliverables, and flagship event packages.
 
 ---
 
-*Maintained by the ICDFA Campus Ambassador Corps.*
+## Core Documents
+
+### Root Reference Files
+| Document | Purpose |
+| --- | --- |
+| [`Ambassador Names.docx`](Ambassador%20Names.docx) | Official directory of Campus Ambassador Corps members |
+| [`official correspondence names on letterhead.docx`](official%20correspondence%20names%20on%20letterhead.docx) | Approved official correspondence reference list |
+
+### [`Documents/`](Documents/) — Governance & Operational Reporting
+| Folder / File | Description |
+| --- | --- |
+| [`Executive Meeting Summaries/`](Documents/Executive%20Meeting%20Summaries/) | Weekly executive meeting summaries, shortlisted volunteer records, and formal proposals |
+| [`Monthly Reports/`](Documents/Monthly%20Reports/) | Monthly operational and executive progress reports tracking corps milestones |
+| [`STALE DOCUMENTS.7z`](Documents/STALE%20DOCUMENTS.7z) | Consolidated historical archive retained for institutional reference |
+
+---
+
+## Projects & Workstreams
+
+### [`Resources/`](Resources/) — Programs, Strategy & Deliverables
+| Folder | Description |
+| --- | --- |
+| [`Brand Assets/`](Resources/Brand%20Assets/) | Official high-resolution (1080p) ICDFA Campus Ambassadors Corps emblem and visual identity files |
+| [`Roadmap And Blueprint/`](Resources/Roadmap%20And%20Blueprint/) | Corps project blueprints, phased festival roadmaps, and official corps letterhead |
+| [`Ambassador Names/`](Resources/Ambassador%20Names/) | Supporting ambassador directories and verification records |
+| [`Projects/Cyber-Festival 2026/`](Resources/Projects/Cyber-Festival%202026/) | Industry track proposals, invitation letters, correspondence, speeches, and Canva promotional assets |
+| [`Projects/CyberSmart Textbook/`](Resources/Projects/CyberSmart%20Textbook/) | CyberSmart Nigeria textbook units (Units 1–5), feedback deliverables, editorial reviews, and external reviewer invitations |
+| [`Projects/Physical Workshop/`](Resources/Projects/Physical%20Workshop/) | Collaborative cybersecurity capacity-building framework and workshop proposals |
+| [`Projects/WorkStream A/`](Resources/Projects/WorkStream%20A/) | Project Cybersecurity Awareness for Schools and consolidated workstream reports |
+| [`Projects/WorkStream B/`](Resources/Projects/WorkStream%20B/) | KYC Abuse and NIN-BVN implementation plans and research frameworks |
+
+---
+
+## Brand Assets
+
+The official **ICDFA Campus Ambassadors Corps** emblem is maintained in print-ready, lossless **1080p PNG** format inside [`Resources/Brand Assets/`](Resources/Brand%20Assets/):
+
+- **Official Emblem (1080p PNG):** [`Resources/Brand Assets/icdfa-cac-emblem-1080p.png`](Resources/Brand%20Assets/icdfa-cac-emblem-1080p.png)
+
+Use this master file for official correspondence, event banners, slide decks, certificates, and digital publications.
+
+---
+
+## Guidelines for Corps Members, Volunteers & Admins
+
+- **Navigating & Downloading:** Browse directly through the tables above to preview PDFs and Markdown documents in GitHub, or download editable `.docx`, `.xlsx`, and `.zip` packages as needed.
+- **Repository Hygiene:** Temporary Office/LibreOffice lock files (`.~lock.*`, `~$*`) and OS metadata files are automatically ignored via [`.gitignore`](.gitignore).
+- **Uploading Large Files:** Keep individual files below GitHub's 100 MB limit and commit files ≥ 20 MB individually with clear, descriptive commit messages to maintain a clean repository history.
+
+---
+
+<div align="center">
+
+**International Cybersecurity & Digital Forensics Academy (ICDFA) — Campus Ambassador Corps**  
+*Learn. Represent. Empower. Secure.*
+
+</div>
