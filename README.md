@@ -72,8 +72,10 @@ Use this master file for official correspondence, event banners, slide decks, ce
 ## Guidelines for Corps Members, Volunteers & Admins
 
 - **Navigating & Downloading:** Browse directly through the tables above to preview PDFs and Markdown documents in GitHub, or download editable `.docx`, `.xlsx`, and `.zip` packages as needed.
+- **Contributing & Naming Standards:** See [`CONTRIBUTING.md`](CONTRIBUTING.md) for folder placement, file naming rules, and large-file commit guidelines.
+- **Conduct & Stewardship:** All contributors and stakeholders are expected to uphold our [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+- **Submitting Without Git:** Open a **Document Submission / Update Request** under the **Issues** tab and an administrator will review and upload your files.
 - **Repository Hygiene:** Temporary Office/LibreOffice lock files (`.~lock.*`, `~$*`) and OS metadata files are automatically ignored via [`.gitignore`](.gitignore).
-- **Uploading Large Files:** Keep individual files below GitHub's 100 MB limit and commit files ≥ 20 MB individually with clear, descriptive commit messages to maintain a clean repository history.
 
 ---
 
