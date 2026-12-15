@@ -49,13 +49,13 @@ This hub serves as the single source of truth and live archive for **corps membe
 | Folder | Description |
 | --- | --- |
 | [`Brand Assets/`](Resources/Brand%20Assets/) | Official high-resolution (1080p) ICDFA Campus Ambassadors Corps emblem and visual identity files |
-| [`Roadmap And Blueprint/`](Resources/Roadmap%20And%20Blueprint/) | Corps project blueprints, phased festival roadmaps, and official corps letterhead |
-| [`Ambassador Names/`](Resources/Ambassador%20Names/) | Supporting ambassador directories and verification records |
-| [`Projects/Cyber-Festival 2026/`](Resources/Projects/Cyber-Festival%202026/) | Industry track proposals, invitation letters, correspondence, speeches, and Canva promotional assets |
-| [`Projects/CyberSmart Textbook/`](Resources/Projects/CyberSmart%20Textbook/) | CyberSmart Nigeria textbook units (Units 1–5), feedback deliverables, editorial reviews, and external reviewer invitations |
+| [`Roadmaps and Blueprints/`](Resources/Roadmaps%20and%20Blueprints/) | Corps project blueprints, phased festival roadmaps, and official corps letterhead |
+| [`Ambassador Directory/`](Resources/Ambassador%20Directory/) | Supporting ambassador directories and verification records |
+| [`Projects/Cyber Festival 2026/`](Resources/Projects/Cyber%20Festival%202026/) | Industry track proposals, invitation letters & speeches, and promotional graphics |
+| [`Projects/CyberSmart Textbook/`](Resources/Projects/CyberSmart%20Textbook/) | CyberSmart Nigeria textbook units (Units 1–5), external reviewer reports, and invitation letters |
 | [`Projects/Physical Workshop/`](Resources/Projects/Physical%20Workshop/) | Collaborative cybersecurity capacity-building framework and workshop proposals |
-| [`Projects/WorkStream A/`](Resources/Projects/WorkStream%20A/) | Project Cybersecurity Awareness for Schools and consolidated workstream reports |
-| [`Projects/WorkStream B/`](Resources/Projects/WorkStream%20B/) | KYC Abuse and NIN-BVN implementation plans and research frameworks |
+| [`Projects/Workstream A - Schools Cybersecurity Awareness/`](Resources/Projects/Workstream%20A%20-%20Schools%20Cybersecurity%20Awareness/) | Project Cybersecurity Awareness for Schools and consolidated workstream reports |
+| [`Projects/Workstream B - KYC and NIN-BVN Research/`](Resources/Projects/Workstream%20B%20-%20KYC%20and%20NIN-BVN%20Research/) | KYC Abuse and NIN-BVN implementation plans and research frameworks |
 
 ---
 
