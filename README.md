@@ -61,11 +61,13 @@ This hub serves as the single source of truth and live archive for **corps membe
 
 ## Brand Assets
 
-The official **ICDFA Campus Ambassadors Corps** emblem is maintained in print-ready, lossless **1080p PNG** format inside [`Resources/Brand Assets/`](Resources/Brand%20Assets/):
+The official **ICDFA Campus Ambassadors Corps** visual identity files are maintained inside [`Resources/Brand Assets/`](Resources/Brand%20Assets/):
 
-- **Official Emblem (1080p PNG):** [`Resources/Brand Assets/icdfa-cac-emblem-1080p.png`](Resources/Brand%20Assets/icdfa-cac-emblem-1080p.png)
+- **Official Emblem (1080p PNG, print-ready):** [`Resources/Brand Assets/icdfa-cac-emblem-1080p.png`](Resources/Brand%20Assets/icdfa-cac-emblem-1080p.png)
+- **GitHub Organization Avatar (512px PNG, < 1 MB):** [`Resources/Brand Assets/icdfa-cac-avatar-512px.png`](Resources/Brand%20Assets/icdfa-cac-avatar-512px.png)
+- **Social Preview Banner (1280 × 640 JPG, < 1 MB):** [`Resources/Brand Assets/icdfa-cac-social-preview-1280x640.jpg`](Resources/Brand%20Assets/icdfa-cac-social-preview-1280x640.jpg)
 
-Use this master file for official correspondence, event banners, slide decks, certificates, and digital publications.
+Use these master files for official correspondence, GitHub branding, event banners, slide decks, certificates, and digital publications.
 
 ---
 
